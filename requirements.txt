@@ -1,0 +1,9 @@
+Flask==2.3.2
+flask-cors==4.0.0
+beautifulsoup4==4.12.2
+requests==2.31.0
+trafilatura==1.6.1
+html2text==2020.1.16
+groq==0.4.2
+lxml>=6.0
+gunicorn==21.2.0
